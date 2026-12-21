@@ -1,0 +1,6 @@
+{
+  "name": "ARZO — Everyday Carry & Bags Storefront",
+  "description": "Premium mobile-first ARZO e-commerce storefront featuring crossbody sling bags, shoulder bags, dynamic product catalog, cart, checkout, and admin dashboard powered by Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
